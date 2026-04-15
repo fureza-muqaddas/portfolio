@@ -12,7 +12,14 @@ const PROJECTS: Project[] = [
   { num: '02', title: 'FinSentinel', description: 'Financial media sentiment analysis — Claude Haiku browser dashboard and Flask/FinBERT server. Scores news sentiment from -1.0 to +1.0 with trend visualization.', tags: ['Claude Haiku', 'FinBERT', 'VADER', 'NewsAPI', 'Chart.js'], github: 'https://github.com/fureza-muqaddas', featured: true },
   { num: '03', title: 'Student Performance Predictor', description: 'End-to-end ML pipeline predicting student outcomes. Feature engineering, model selection, and deployed inference API.', tags: ['scikit-learn', 'Python', 'Pandas', 'Flask'], github: 'https://github.com/fureza-muqaddas' },
   { num: '04', title: 'Book Recommender System', description: 'Collaborative filtering and content-based hybrid recommender. Deployed with clean UI for real-time suggestions.', tags: ['Python', 'NLP', 'Cosine Similarity', 'Streamlit'], github: 'https://github.com/fureza-muqaddas' },
-  { num: '05', title: 'AB Wildfire Predictor', description: 'Coming soon — wildfire occurrence prediction using Alberta open data, weather features, and gradient boosting.', tags: ['XGBoost', 'Alberta Open Data', 'Geospatial', 'Python'] },
+  { 
+  num: '05', 
+  title: 'AB Wildfire Predictor', 
+  description: 'Wildfire ignition risk prediction model using Alberta historical fire data and CWFIS FWI weather indices (2006–2021). XGBoost classifier with geospatial feature engineering.', 
+  tags: ['XGBoost', 'Alberta Open Data', 'CWFIS', 'Python', 'Geospatial'],
+  github: 'https://github.com/fureza-muqaddas/ALBERTA-Wildfire-Occurrence-Prediction-Model.git',
+  featured: true
+},
   { num: '06', title: 'Edmonton Air Quality Analysis', description: 'Coming soon — smoke and particulate analysis tied to wildfire events. Time-series modeling with station-level granularity.', tags: ['Time Series', 'ARIMA', 'Open Data YEG', 'Plotly'] },
 ];
 
